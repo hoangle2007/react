@@ -1,0 +1,51 @@
+export const CULTURAL_STICKERS = [
+  {
+    id: 'non-la',
+    name: 'Nón Lá',
+    subtitle: 'Dáng Việt thanh tao',
+    proverb: '“Nón lá che nắng che mưa, giữ hồn quê Việt ngàn xưa vẫn còn.”',
+    noteIndex: 0,
+    animation: 'floatGentle 3.6s ease-in-out infinite',
+  },
+  {
+    id: 'den-long',
+    name: 'Đèn Lồng Hội An',
+    subtitle: 'Ánh sáng phố cổ',
+    proverb: '“Đêm rằm phố Hội lung linh, đèn hoa đăng tỏa ấm tình sông Hoài.”',
+    noteIndex: 1,
+    animation: 'lanternSway 3.1s ease-in-out infinite',
+  },
+  {
+    id: 'hoa-sen',
+    name: 'Hoa Sen Hồng',
+    subtitle: 'Quốc hoa thanh khiết',
+    proverb: '“Gần bùn mà chẳng hôi tanh mùi bùn — Biểu tượng khí phách Việt.”',
+    noteIndex: 2,
+    animation: 'floatGentle 4.1s ease-in-out infinite',
+  },
+  {
+    id: 'banh-chung',
+    name: 'Bánh Chưng Xanh',
+    subtitle: 'Hương vị Tết cổ truyền',
+    proverb: '“Thịt mỡ, dưa hành, câu đối đỏ — Cây nêu, tràng pháo, bánh chưng xanh.”',
+    noteIndex: 3,
+    animation: 'floatGentle 3.4s ease-in-out infinite',
+  },
+  {
+    id: 'trong-dong',
+    name: 'Trống Đồng',
+    subtitle: 'Hào khí Lạc Hồng',
+    proverb: '“Âm vang Đông Sơn ngàn năm vọng lại, khắc ghi cội nguồn dân tộc.”',
+    noteIndex: 4,
+    animation: 'spinSlow 18s linear infinite',
+  },
+  {
+    id: 'ca-phe',
+    name: 'Cà Phê Phin',
+    subtitle: 'Nhịp sống Sài Gòn - Hà Nội',
+    proverb: '“Từng giọt cà phê chậm rơi, gói trọn câu chuyện sớm mai đất Việt.”',
+    noteIndex: 2,
+    animation: 'floatGentle 3.8s ease-in-out infinite',
+  },
+];
+
